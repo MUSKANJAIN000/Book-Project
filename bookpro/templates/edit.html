@@ -1,0 +1,29 @@
+
+{% extends 'index.html' %} 
+{% block content %}
+    <form method="post" action="{% url 'edit1' res.id %}">
+        {% csrf_token %}
+        <table align="center" border="1">
+            <tr>
+                <td>title</td>
+                <td><input type="text" name="title" id="title" value="{{ res.title }}"></td>
+            </tr>
+            <tr>
+                <td>author_name</td>
+                <td><input type="text" name="author_name" id="author_name" value="{{ res.author_name }}"></td>
+            </tr>
+            <tr>
+                <td>discription</td>
+                <td><input type="text" name="discription" id="discription" value="{{ res.discription }}"></td>
+            </tr>
+            <tr>
+                <td>price</td>
+                <td><input type="text" name="price" id="price" value="{{ res.price }}"></td>
+            </tr>
+            <tr>
+                <td colspan="2" align="center"><input type="submit" value="submit"></td>
+            </tr>
+            <a href="{% url 'display' %}">display data</a>
+        </table>
+    </form>
+    {% endblock %}

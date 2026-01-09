@@ -1,0 +1,38 @@
+body {
+  margin: 0;
+  padding: 0;
+}
+#contener {
+  height: 700px;
+  width: 70%;
+  margin: 15%;
+}
+#header {
+  height: 150px;
+  background-color: rgb(86, 212, 216);
+}
+#nav {
+  height: 45px;
+  margin-top: -20px;
+  background-color: rgb(179, 167, 167);
+}
+ul {
+  list-style: none;
+}
+ul li {
+  display: inline-block;
+  margin: 10px 50px;
+}
+ul li a{
+    text-decoration: none;
+}
+#content {
+  background-color: rgb(14, 249, 249);
+  height: 400px;
+}
+#footer {
+  height: 20px;
+  background-color: rgb(69, 67, 63);
+  text-align: center;
+  padding: 10px;
+}

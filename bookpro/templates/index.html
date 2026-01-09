@@ -1,0 +1,48 @@
+{% load static %}
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="{% static 'css/style.css' %}" rel="stylesheet">
+</head>
+<body>
+    <div id="contener">
+        {% block header%}
+        <div id="header">
+            <img src="{% static 'images/Book-Logo-PNG-Image.png' %} " height="150px" width="300px">
+        </div>
+        {% endblock %}
+
+        {% block menu %}
+        <div id="nav">
+            <ul>
+                <li><a href="#">HOME</a></li>
+                <li><a href="#">ABOUT</a></li>
+                <li><a href="registration/">REGISTER</a></li>
+                <li><a href="#">LOGIN</a></li>
+            </ul>
+        </div>
+        {% endblock %}
+
+        {% block content %}
+        <div id="content">
+            <div>An integrated library system (ILS), also known as a library management system (LMS),[1][2] is an enterprise resource planning system for a library, used to track items owned, orders made, bills paid, and patrons who have borrowed.
+
+An ILS is usually made up of a relational database, software to interact with that database, and two graphical user interfaces (one for patrons, one for staff). Most ILSes separate software functions into discrete programs called modules, each of them integrated with a unified interface. Examples of modules might include:
+
+acquisitions (ordering, receiving, and invoicing materials)
+cataloging (classifying and indexing materials)
+circulation (lending materials to patrons and receiving them back)
+serials (tracking magazine, journals, and newspaper holdings)
+online public access catalog or OPAC (public user interface)
+Each patron and item has a unique ID in the database that allows the ILS to track its activity.</div>
+        </div>
+        {% endblock %}
+
+        {% block footer %}
+        <div id="footer"> Design by - MUSKAN JAIN </div>
+        {% endblock %}
+    </div>
+</body>
+</html>

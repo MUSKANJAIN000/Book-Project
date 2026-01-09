@@ -1,0 +1,26 @@
+
+{% extends 'index.html' %} 
+{% block content %}
+        <table align="center" border="1">
+            <tr>
+                <th>s_no</th>
+                <th>title</th>
+                <th>author_name</th>
+                <th>discription</th>
+                <th>price</th>
+                <th>delete</th>
+                <th>update</th>
+            </tr>
+            {% for s in res %}
+            <tr>
+                <td>{{ s.id }}</td>
+                <td>{{ s.title }}</td>
+                <td> {{ s.author_name }}</td>
+                <td> {{ s.discription }}</td>
+                <td> {{ s.price }}</td>
+                <td><a href="/delete/{{s.id}}">delete</a></td>
+                <td><a href="/edit/{{s.id}}">edit</a></td>
+            </tr>
+            {% endfor %}
+        </table>
+    {% endblock %}
